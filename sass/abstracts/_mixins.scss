@@ -1,0 +1,20 @@
+@mixin flex($justify: center,
+    $align: center,
+    $gap: 1rem) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    gap: $gap;
+}
+@mixin breakpoint($size) {
+    @media(max-width:$size) {
+        @content;
+    }
+}
+@mixin container {
+    width: min(
+        calc(100% - (var(--container-padding) * 2)),
+        var(--container-width)
+    );
+    margin-inline:auto;
+}

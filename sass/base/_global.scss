@@ -1,0 +1,17 @@
+@use "../abstracts/mixins" as m;
+.container {
+    @include m.container;
+}
+body {
+    min-height: 100vh;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family:
+        "Inter",
+        system-ui,
+        sans-serif;
+    line-height: 1.5;
+    transition:
+        background .3s ease,
+        color .3s ease;
+}
