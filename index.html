@@ -1,30 +1,29 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <!-- Codificación -->
-    <meta charset="UTF-8">
-    <!-- Responsive -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- SEO -->
-    <title>
-        Cristian Camilo Rodriguez | Full Stack Developer & QA Automation Engineer
-    </title>
-    <meta name="description"
-        content="Portafolio profesional de Cristian Camilo Rodriguez, Full Stack Developer y QA Automation Engineer especializado en desarrollo web, automatización de pruebas y aplicaciones escalables.">
-    <meta name="keywords"
-        content="Full Stack Developer, QA Automation Engineer, JavaScript, React, Node.js, Selenium, Playwright, Portafolio">
-    <meta name="author" content="Cristian Camilo Rodriguez">
-    <!-- Robots -->
-    <meta name="robots" content="index, follow">
-    <!-- Color navegador -->
-    <meta name="theme-color" content="#0d8f52">
-    <!-- Open Graph -->
-    <meta property="og:title" content="Cristian Camilo Rodriguez | Full Stack Developer">
-    <meta property="og:description" content="Desarrollo aplicaciones web modernas y automatizo procesos de calidad.">
-    <meta property="og:image" content="assets/images/preview.webp">
-    <meta property="og:type" content="website">
-    <!-- <meta
+  <!-- Codificación -->
+  <meta charset="UTF-8">
+  <!-- Responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO -->
+  <title>
+    Cristian Camilo Rodriguez | Full Stack Developer & QA Automation Engineer
+  </title>
+  <meta name="description"
+    content="Portafolio profesional de Cristian Camilo Rodriguez, Full Stack Developer y QA Automation Engineer especializado en desarrollo web, automatización de pruebas y aplicaciones escalables.">
+  <meta name="keywords"
+    content="Full Stack Developer, QA Automation Engineer, JavaScript, React, Node.js, Selenium, Playwright, Portafolio">
+  <meta name="author" content="Cristian Camilo Rodriguez">
+  <!-- Robots -->
+  <meta name="robots" content="index, follow">
+  <!-- Color navegador -->
+  <meta name="theme-color" content="#0d8f52">
+  <!-- Open Graph -->
+  <meta property="og:title" content="Cristian Camilo Rodriguez | Full Stack Developer">
+  <meta property="og:description" content="Desarrollo aplicaciones web modernas y automatizo procesos de calidad.">
+  <meta property="og:image" content="assets/images/preview.webp">
+  <meta property="og:type" content="website">
+  <!-- <meta
         property="og:url"
         content="https://cristianrodriguez.dev">
         Lo ideal es crear una imagen específica para compartir el portafolio, por ejemplo:
@@ -34,75 +33,123 @@
         Algunos iconos de tecnologías (React, Node.js, Playwright, etc.).
         Los colores de tu marca personal.
      -->
-    <!-- Twitter
+  <!-- Twitter
     <meta
         name="twitter:card"
         content="summary_large_image">
     -->
-    <!-- Canonical -->
-    <!--<link
+  <!-- Canonical -->
+  <!--<link
         rel="canonical"
         href="https://juanperez.dev"> -->
-    <!-- Favicon -->
-    <link rel="icon" href="assets/favicon.ico">
-    <!-- CSS -->
-    <link rel="stylesheet" href="css/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <!-- Favicon -->
+  <link rel="icon" href="assets/favicon.ico">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
 </head>
-
 <body>
-    <header class="header">
-        <div class="header__container">
-            <!-- Logo -->
-            <a href="#" class="header__brand">
-                <span class="header__logo">J</span>
-                <span class="header__name">Juan<span class="header__dot">.</span></span>
+  <header class="header">
+    <div class="header__container">
+      <!-- Logo -->
+      <a href="#" class="header__brand">
+        <span class="header__logo">CR.</span>
+      </a>
+      <!-- Checkbox -->
+      <input type="checkbox" id="menu-toggle" class="header__checkbox">
+      <!-- Botón hamburguesa -->
+      <label for="menu-toggle" class="header__toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <!-- Navegación -->
+      <nav class="header__nav">
+        <ul class="header__menu">
+          <li class="header__item">
+            <a class="header__link header__link--active" href="#">
+              Inicio
             </a>
-            <!-- Checkbox -->
-            <input type="checkbox" id="menu-toggle" class="header__checkbox">
-            <!-- Botón hamburguesa -->
-            <label for="menu-toggle" class="header__toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
-            <!-- Navegación -->
-            <nav class="header__nav">
-                <ul class="header__menu">
-                    <li class="header__item">
-                        <a class="header__link header__link--active" href="#">
-                            Inicio
-                        </a>
-                    </li>
-                    <li class="header__item">
-                        <a class="header__link" href="#">
-                            Sobre mí
-                        </a>
-                    </li>
-                    <li class="header__item">
-                        <a class="header__link" href="#">
-                            Experiencia
-                        </a>
-                    </li>
-                    <li class="header__item">
-                        <a class="header__link" href="#">
-                            Proyectos
-                        </a>
-                    </li>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="#">
+              Sobre mí
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="#">
+              Experiencia
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="#">
+              Proyectos
+            </a>
+          </li>
+          <li class="header__item">
+            <a class="header__link" href="#">
+              Contacto
+            </a>
+          </li>
+        </ul>
+      </nav>
+      <!-- Acciones -->
+      <div class="header__actions">
+        <button class="header__action">EN</button>
+        <button class="header__action">🌙</button>
+      </div>
+    </div>
+  </header>
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="hero__container">
+      <figure class="hero__image">
+        <img src="assets/Profile-removebg-preview.png" alt="Juan Pérez, Full Stack Developer y QA Automation Engineer"
+          width="320" height="320" loading="eager" decoding="async">
+      </figure>
+      <article class="hero__content">
+        <p class="hero__subtitle">
+          Hola, soy
+        </p>
+        <h1 id="hero-title">
+          Juan Pérez
+        </h1>
+        <h2 class="hero__profession">
+          Full Stack Developer |
+          QA Automation Engineer
+        </h2>
+        <p class="hero__description">
+          Desarrollo aplicaciones web escalables,
+          APIs y soluciones de automatización para
+          mejorar la calidad del software.
+        </p>
+        <nav class="hero__actions" aria-label="Acciones principales">
+          <a href="#contacto">
+            Contactarme
+          </a>
+          <a href="#proyectos">
+            Ver proyectos
+          </a>
+          <a href="assets/cv.pdf" download>
+            Descargar CV
+          </a>
+        </nav>
+      </article>
+    </div>
+  </section>
+  <section class="about" id="sobre-mi" aria-labelledby="about-title">
+    <div class="about__container">
+      <h2 id="about-title">
+        Sobre mí
+      </h2>
+      <p class="about__description">
+        Soy un desarrollador Full Stack y QA Automation Engineer con experiencia en la creación de aplicaciones web escalables y soluciones de automatización para mejorar la calidad del software. Me apasiona aprender nuevas tecnologías y aplicar las mejores prácticas en el desarrollo de software.
+      </p>
+    </div>
 
-                    <li class="header__item">
-                        <a class="header__link" href="#">
-                            Contacto
-                        </a>
-                    </li>
-                </ul>
-            </nav>
-            <!-- Acciones -->
-            <div class="header__actions">
-                <button class="header__action">EN</button>
-                <button class="header__action">🌙</button>
-            </div>
-        </div>
-    </header>
+  </section>
 </body>
-
 </html>

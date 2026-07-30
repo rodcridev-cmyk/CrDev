@@ -1,3 +1,7 @@
+@use "../abstracts/mixins" as m;
+.container {
+    @include m.container;
+}
 body {
     min-height: 100vh;
     background: var(--color-bg);

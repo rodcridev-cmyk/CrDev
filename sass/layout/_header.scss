@@ -1,0 +1,187 @@
+@use "../abstracts/mixins" as m;
+.header {
+  width: 100%;
+  background: var(--bg-nav);
+  border-bottom:
+    1px solid var(--color-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  &__container {
+    @include m.container;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+  /*
+    ==========================
+    BRAND
+    ==========================
+    */
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+  &__logo {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    background: var(--color-surface);
+    border-radius: 12px;
+    color: var(--color-text);
+  }
+  &__name {
+    span {
+      color: var(--color-primary);
+    }
+  }
+  /*
+    ==========================
+    NAVIGATION
+    ==========================
+    */
+  &__nav {
+    margin-left: auto;
+  }
+  &__menu {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+  }
+  &__link {
+    display: block;
+    padding: .7rem 1rem;
+    border-radius: 999px;
+    color: var(--color-text);
+    font-size:1.4rem;
+    font-weight:500;
+    transition:
+      background .3s ease,
+      color .3s ease;
+    &:hover {
+      background:
+        var(--color-surface);
+    }
+    &--active {
+      background:
+        var(--color-primary-light);
+    }
+  }
+  /*
+    ==========================
+    ACTIONS
+    ==========================
+    */
+  &__actions {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+  }
+  &__action {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: var(--color-text);
+    transition: .3s;
+    &:hover {
+      background:
+        var(--color-surface);
+    }
+  }
+  /*
+    ==========================
+    MOBILE MENU
+    ==========================
+    */
+  &__checkbox {
+    display: none;
+  }
+  &__toggle {
+    display: none;
+    width: 35px;
+    cursor: pointer;
+    span {
+      display: block;
+      height: 3px;
+      margin: 6px 0;
+      background:
+        var(--color-text);
+      border-radius: 10px;
+      transition: .3s;
+    }
+  }
+}
+@include m.breakpoint(1024px){
+.header {
+    &__container {
+        gap:1rem;
+    }
+    &__menu {
+        gap:0;
+    }
+    &__link {
+        padding:.6rem .7rem;
+    }
+}
+}
+@include m.breakpoint(768px){
+.header {
+    &__toggle {
+        display:block;
+        order:3;
+    }
+    &__actions {
+        margin-left:auto;
+    }
+    &__nav {
+        position:absolute;
+        top:80px;
+        left:0;
+        width:100%;
+        background:
+            var(--color-bg);
+        border-bottom:
+            1px solid var(--color-border);
+        display:none;
+    }
+    &__menu {
+        flex-direction:column;
+        align-items:stretch;
+        padding:1.5rem;
+    }
+    &__link {
+        width:100%;
+        text-align:center;
+    }
+    // Abrir menú
+    &__checkbox:checked ~ &__nav {
+        display:block;
+    }
+    // Animación hamburguesa
+    &__checkbox:checked 
+    + &__toggle {
+        span:nth-child(1){
+            transform:
+                rotate(45deg)
+                translate(6px,6px);
+        }
+        span:nth-child(2){
+            opacity:0;
+        }
+        span:nth-child(3){
+            transform:
+                rotate(-45deg)
+                translate(6px,-6px);
+        }
+    }
+}
+}

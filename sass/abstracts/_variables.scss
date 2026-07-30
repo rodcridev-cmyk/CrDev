@@ -1,7 +1,8 @@
 :root {
-    --color-bg: #ffffff;
+    --color-bg: #E8F5E9;
+    --bg-nav: #1B5E20;
     --color-surface: #f8f8f8;
-    --color-text: #1c1c1c;
+    --color-text: #F7F4ED;
     --color-primary: #008f4c;
     --color-primary-light: #c8f0da;
     --color-border: #e5e5e5;
@@ -11,4 +12,12 @@
     --container-width: 1200px;
     --transition:
         .3s ease;
+    --container-width:1280px;
+    --container-padding:1rem;
+     --font-primary:
+        "Inter",
+        sans-serif;
+    --font-heading:
+        "Manrope",
+        sans-serif;
 }
