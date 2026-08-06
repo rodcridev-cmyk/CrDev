@@ -1,0 +1,14 @@
+@use '../abstracts/mixins' as m;
+.footer {
+  width: 100%;
+  background: var(--bg-nav);
+  border-top: 1px solid var(--color-border);
+  &__container {
+    @include m.container;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+}
